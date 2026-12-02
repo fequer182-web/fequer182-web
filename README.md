@@ -27,26 +27,53 @@ Também uso Tkinter para interfaces e PyAutoGUI e Tesseract em automações com 
 
 ## Projetos em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fequer182-web/crome">Crome</a></h3>
-      <p><strong>C++20 · CMake</strong></p>
-      <p>Projeto com código modular, testes e scripts de compilação para diferentes versões.</p>
-      <p><a href="https://github.com/fequer182-web/crome">Ver repositório →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/fequer182-web/tibia-bot-7.4">Cromin</a></h3>
-      <p><strong>Python · Tkinter</strong></p>
-      <p>Projeto de estudo de automação para Windows com interface gráfica, documentação de arquitetura e testes simulados.</p>
-      <p><a href="https://github.com/fequer182-web/tibia-bot-7.4">Ver repositório →</a></p>
-    </td>
-  </tr>
-</table>
+### Crome
 
-- **OTServer e OTClient** · Estudos de integração entre cliente e servidor com C++ e Lua, adaptação de módulos e tratamento de eventos.
-- **Automação e OCR** · Scripts em Python para capturar a tela e extrair texto com PyAutoGUI e Tesseract.
-- **Roblox Studio** · Protótipos de minigames educativos em Luau com interfaces e salvamento do progresso.
+<img src="assets/projetos/crome.webp" width="600" alt="Ilustração de Crome. Três módulos conectados por um traço azul.">
+
+Aplicativo desktop modular com uma interface para configurar os recursos do projeto. A estrutura com CMake permite compilar e testar versões diferentes.
+
+**C++20 · ImGui · CMake** · [Ver repositório](https://github.com/fequer182-web/crome)
+
+---
+
+### Cromin
+
+<img src="assets/projetos/cromin.webp" width="600" alt="Ilustração de Cromin. Painel de automação com controles iluminados em âmbar.">
+
+Painel para Windows que reúne rotinas de automação em uma interface gráfica. Inclui documentação de arquitetura e testes em cenários simulados.
+
+**Python · Tkinter** · [Ver repositório](https://github.com/fequer182-web/tibia-bot-7.4)
+
+---
+
+### OTServer e OTClient
+
+<img src="assets/projetos/otserver.webp" width="600" alt="Ilustração de OTServer e OTClient. Servidor ligado a dois clientes com linhas azuis e verdes.">
+
+Laboratório local para estudar a comunicação entre cliente e servidor de jogos. Adaptei módulos para lidar com eventos e com a troca de dados entre as duas partes.
+
+**C++ · Lua · Integração cliente-servidor**
+
+---
+
+### Automação e OCR
+
+<img src="assets/projetos/ocr.webp" width="600" alt="Ilustração de Automação e OCR. Linha de digitalização passando sobre um documento.">
+
+Scripts que capturam imagens da tela e convertem o conteúdo em texto, que pode ser reutilizado em outras automações.
+
+**Python · PyAutoGUI · Tesseract**
+
+---
+
+### Roblox Studio
+
+<img src="assets/projetos/roblox.webp" width="600" alt="Ilustração de Roblox Studio. Percurso isométrico com blocos, etapas e um ponto de controle.">
+
+Protótipos de minigames educativos com interfaces interativas e salvamento do progresso dos jogadores entre sessões.
+
+**Roblox Studio · Luau · Persistência de dados**
 
 ## Formação
 
